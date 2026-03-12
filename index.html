@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Endless Runner 3D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">Score: <span id="score">0</span></div>
+    <div id="game-over" class="hidden">
+      <div class="game-over-card">
+        <h1>Game Over</h1>
+        <p>Refresh to play again.</p>
+      </div>
+    </div>
+    <canvas id="game"></canvas>
+
+    <script src="https://unpkg.com/three@0.161.0/build/three.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
